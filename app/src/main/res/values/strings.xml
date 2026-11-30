@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">AB iPhone Eraser</string>
+    <string name="app_version_label">Version 1.0</string>
+    <string name="app_subtitle">Precision iOS Erase &amp; Recovery Suite</string>
+
+    <string name="otp_section_title">Server OTP Verification</string>
+    <string name="otp_section_subtitle">Enter the single-use 6-digit OTP locked to your Hardware ID to unlock the erase console.</string>
+    <string name="otp_verify_button">Verify &amp; Unlock</string>
+    <string name="otp_verifying_label">Verifying with server…</string>
+    <string name="otp_get_button">Get OTP</string>
+    <string name="otp_get_whatsapp_sub">WhatsApp +92 328 8633540</string>
+    <string name="otp_paste_button">Paste</string>
+    <string name="otp_clear_button">Clear</string>
+    <string name="otp_device_id_label">Hardware ID</string>
+    <string name="otp_copied_feedback">Hardware ID copied</string>
+    <string name="otp_secure_badge">Single-Use · Device Locked</string>
+
+    <string name="server_status_online">Server Online</string>
+    <string name="server_status_checking">Checking Server…</string>
+    <string name="server_status_offline">Server Offline</string>
+
+    <string name="nav_console">Eraser</string>
+    <string name="nav_guide">DFU Guide</string>
+    <string name="nav_server">License</string>
+
+    <string name="console_usb_connected">Apple Device Detected</string>
+    <string name="console_usb_other">USB Device Attached (Non-Apple)</string>
+    <string name="console_usb_waiting">Waiting for iPhone via USB OTG</string>
+    <string name="console_scan_usb">Scan USB Bus</string>
+    <string name="console_modes_title">Erase &amp; Utility Protocols</string>
+    <string name="console_terminal_title">Live Telemetry Console</string>
+    <string name="console_clear_logs">Clear</string>
+    <string name="console_run_action">Execute Protocol</string>
+
+    <string name="guide_title">Recovery &amp; DFU Assistant</string>
+    <string name="guide_subtitle">Interactive step timer for placing an iPhone into Recovery or DFU mode before connecting via USB OTG.</string>
+    <string name="guide_start_timer">Start Guided Timer</string>
+    <string name="guide_stop_timer">Reset Timer</string>
+
+    <string name="session_title">License &amp; Server Status</string>
+    <string name="session_lock_button">Lock &amp; Sign Out</string>
+    <string name="session_ping_button">Test Server Connection</string>
+    <string name="session_whatsapp_support">Contact Support on WhatsApp</string>
+
+    <string name="cd_hero_banner">AB iPhone Eraser official logo</string>
+    <string name="cd_copy_device_id">Copy device ID to clipboard</string>
+    <string name="cd_whatsapp_icon">Open WhatsApp chat to request OTP</string>
+    <string name="cd_refresh_server">Refresh server connection status</string>
+    <string name="cd_usb_radar">USB connection status radar</string>
+    <string name="cd_lock_session">Lock session and return to OTP screen</string>
+</resources>

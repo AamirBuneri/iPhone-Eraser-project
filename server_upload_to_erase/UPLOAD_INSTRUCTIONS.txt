@@ -1,0 +1,19 @@
+AB iPhone Eraser v1.0 - OTP Server Deployment Guide
+====================================================
+
+Files to upload to your hosting (cPanel / FTP -> public_html/erase/):
+  1. verify.php   (Strict Single-Device, Single-Use OTP Verification API)
+  2. admin.php    (Web Admin Panel to generate & revoke device-locked OTPs)
+  3. .htaccess    (Blocks public access to SQLite files & enforces HTTPS)
+
+How the Single-Device, Single-Use OTP Flow Works:
+  1. Customer opens AB iPhone Eraser v1.0 — the app shows their unique Hardware ID
+     (e.g. AB-4F9A-8C21-E7B3).
+  2. Customer taps "Get OTP" -> WhatsApp opens your chat (+923288633540) with a
+     formatted message requesting an iPhone erase OTP and including their exact Hardware ID.
+  3. You open https://www.aamirbuneri.com/erase/admin.php, paste their Hardware ID,
+     and click "Generate 1-Use Device OTP".
+  4. Send the 6-digit OTP back on WhatsApp (use the "Copy WhatsApp Reply" button).
+  5. When the customer verifies the OTP on their phone:
+     - If someone else tries the key on a different Hardware ID -> BLOCKED.
+     - Once verified on the matching device -> the key is IMMEDIATELY EXPIRED and cannot be reused.

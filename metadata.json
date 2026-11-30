@@ -1,0 +1,6 @@
+{
+  "name": "AB iPhone Eraser",
+  "description": "Modern animated iPhone erase utility with server-backed OTP verification via aamirbuneri.com/erase and direct WhatsApp OTP support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
